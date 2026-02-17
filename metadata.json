@@ -1,0 +1,7 @@
+{
+  "name": "Precision Pest Inspections",
+  "description": "High-converting, authoritative pest control landing page focused on high-ticket inspections and property management solutions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
